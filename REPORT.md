@@ -17,8 +17,8 @@ BC получает картинку 84×84 с камеры `overview` и про
 | Чекпоинт | sha256 | Результат | Файл |
 |---|---|---|---|
 | `runs/ppo/experts/ur5e/cup_plate/last.zip`, рецепт `configs/ppo_calibrated.json`, скопирован со стадии `stage_027` 6 декабря | `57121c9f8013e70b221d835321346a261ec324eab38c74281dc99a254b5fdc37` | success_rate 0.0, 0 из 50, все 1000 шагов, failure `timeout`, 6 декабря 2026 | `runs/ur5e/cup_plate/rl_eval.json` |
-| `runs/ppo/stage_008/last.zip` | в отчёте проверки не записан | success_rate 0.0, 0 из 10, timeout на шаге 1000, seed 50000 | `runs/ur5e/cup_plate/rl_eval_stage008_10.json` |
-| `runs/ppo_ordinary_long/experts/ur5e/cup_plate/last.zip` | в отчёте проверки не записан | success_rate 0.0, 0 из 50, timeout, 6 декабря 2026 | `runs/ur5e/cup_plate/rl_eval_ordinary_long.json` |
+| `runs/ppo/stage_008/last.zip` | `aaa45d8c7914cd2af0702f4e0169ea8320c16793bca2aa66695884350f511469` | success_rate 0.0, 0 из 10, timeout на шаге 1000, seed 50000 | `runs/ur5e/cup_plate/rl_eval_stage008_10.json` |
+| `runs/ppo_ordinary_long/experts/ur5e/cup_plate/last.zip` | `f136d637346ee12e81212e2d70ecbe6b6e313d70cef05907c32605e17aaf2437` | success_rate 0.0, 0 из 50, timeout, 6 декабря 2026 | `runs/ur5e/cup_plate/rl_eval_ordinary_long.json` |
 | `runs/ppo/stage_026/last.zip` | `2412ad51e252e58f0b139776c4952fb6e14882c103dde86bab6e320c4e83932c` | success_rate 0.0, 6 декабря 2026 | `runs/ur5e/cup_plate/rl_eval_stage026.json` |
 | `runs/ppo_early_ordinary_2env/experts/ur5e/cup_plate/last.zip` | `16dbf64f3802b84daca925d7d27bbbcee262b35fa0eae66d37449dc04a97baa2` | success_rate 1.0, 50 из 50, 7 декабря 2026 | `runs/ur5e/cup_plate/rl_eval_early_ordinary_2env.json` |
 
