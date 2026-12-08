@@ -1,0 +1,6 @@
+﻿path: C:\Dev\ap-physicalai-final-main\runs\ppo_early_ordinary_2env\experts\ur5e\cup_plate\last.zip
+sha256: 16dbf64f3802b84daca925d7d27bbbcee262b35fa0eae66d37449dc04a97baa2
+recorded_before_eval: 2026-12-07T07:41:28+03:00
+episodes: 50
+seed: 50000
+out: C:\Dev\ap-physicalai-final-main\runs\ur5e\cup_plate\rl_eval_early_ordinary_2env.json

@@ -1,0 +1,59 @@
+checkpoint: /mnt/c/Dev/ap-physicalai-final-main/runs/ppo/stage_026/last.zip
+sha256: 2412ad51e252e58f0b139776c4952fb6e14882c103dde86bab6e320c4e83932c
+use_sde: True
+sde_sample_freq: 8
+no learn(); weights frozen
+
+A constructor CurriculumEnv:
+  robot=ur5e task=cup_plate parameters={} reward_stage=place
+  max_steps=400 phase=30 normal_fraction=1.0 phase_window=0
+  state_bank=/mnt/c/Dev/ap-physicalai-final-main/assets/reset_states/ur5e_cup_plate_source_df07fc965843
+  seed: first reset(seed=0), later resets continue that RNG
+  actions: policy.forward(deterministic=False), reset_noise every sde_sample_freq
+B constructor ManipulationEnv, as evaluate():
+  robot=ur5e task=cup_plate parameters=None reward_stage=place
+  max_steps=1000 observation=state
+  seeds 50000-50009
+  actions: predict(deterministic=True)
+
+fields that differ:
+  phase: A phase=30; B has no phase
+  horizon: A max_steps=400; B max_steps=1000
+  spawn: A state_bank, normal_fraction=1.0, phase_window=0; B has no bank
+  reward: both reward_stage=place
+
+A episode 0: success=0 steps=400 distance=0.309298 cup_xpos=[ 0.422191 -0.143683  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 1: success=0 steps=400 distance=0.302830 cup_xpos=[ 0.412264 -0.134988  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 2: success=0 steps=400 distance=0.302173 cup_xpos=[ 0.421706 -0.136328  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 3: success=0 steps=400 distance=0.299844 cup_xpos=[ 0.426961 -0.134946  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 4: success=0 steps=400 distance=0.312378 cup_xpos=[ 0.425718 -0.147463  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 5: success=0 steps=400 distance=0.301491 cup_xpos=[ 0.41481  -0.134189  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 6: success=0 steps=400 distance=0.307959 cup_xpos=[ 0.416795 -0.141237  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 7: success=0 steps=400 distance=0.304675 cup_xpos=[ 0.413989 -0.13727   0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 8: success=0 steps=400 distance=0.307574 cup_xpos=[ 0.421846 -0.141861  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+A episode 9: success=0 steps=400 distance=0.301767 cup_xpos=[ 0.427693 -0.137031  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50000: success=0 steps=1000 distance=0.314427 cup_xpos=[ 0.415499 -0.147578  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50001: success=0 steps=1000 distance=0.299409 cup_xpos=[ 0.427095 -0.134528  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50002: success=0 steps=1000 distance=0.307664 cup_xpos=[ 0.425149 -0.14257   0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50003: success=0 steps=1000 distance=0.311419 cup_xpos=[ 0.418605 -0.145143  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50004: success=0 steps=1000 distance=0.298558 cup_xpos=[ 0.426717 -0.133595  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50005: success=0 steps=1000 distance=0.302188 cup_xpos=[ 0.422447 -0.136488  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50006: success=0 steps=1000 distance=0.299678 cup_xpos=[ 0.416368 -0.132673  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50007: success=0 steps=1000 distance=0.303682 cup_xpos=[ 0.42761  -0.138962  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50008: success=0 steps=1000 distance=0.312993 cup_xpos=[ 0.420976 -0.147215  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+B episode seed=50009: success=0 steps=1000 distance=0.307916 cup_xpos=[ 0.41578  -0.140979  0.438   ] goal=[0.48  0.16  0.448] reset_info_keys=['is_success'] failure=timeout
+
+A successes: 0/10
+A mean_episode_length: 400.0000
+A mean_initial_distance: 0.304999
+A mean_cup_xpos: [ 0.420398 -0.1389    0.438   ]
+A mean_goal: [0.48  0.16  0.448]
+
+B successes: 0/10
+B mean_episode_length: 1000.0000
+B mean_initial_distance: 0.305793
+B mean_cup_xpos: [ 0.421625 -0.139973  0.438   ]
+B mean_goal: [0.48  0.16  0.448]
+
+initial distance A minus B: -0.000794
+

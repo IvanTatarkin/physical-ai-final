@@ -1,0 +1,12 @@
+{"use_sde": true, "policy_use_sde": true, "sde_sample_freq": 8, "predict_deterministic": false, "squash_output": false}
+{
+  "successes": 0,
+  "n": 50,
+  "success_rate": 0.0,
+  "timeouts": 50,
+  "reward_min": -67.34646771321928,
+  "reward_max": -4.724349417990626,
+  "use_sde": true,
+  "predict_deterministic": false,
+  "out": "/mnt/c/Dev/ap-physicalai-final-main/runs/ur5e/cup_plate/rl_eval_stage026_stochastic.json"
+}
