@@ -1,0 +1,6 @@
+{
+  "light": {
+    "key_light": {"diffuse": [0.15, 0.15, 0.15]},
+    "spotlight": {"diffuse": [0.2, 0.2, 0.2]}
+  }
+}

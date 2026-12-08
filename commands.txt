@@ -1,0 +1,7 @@
+python -m physical_ai.evaluate --robot ur5e --task cup_plate --kind rl --checkpoint runs/ppo_early_ordinary_2env/experts/ur5e/cup_plate/last.zip --episodes 50 --seed 50000 --out runs/ur5e/cup_plate/rl_eval_early_ordinary_2env.json
+
+python -m physical_ai.evaluate --robot ur5e --task cup_plate --kind bc --checkpoint runs/ur5e/cup_plate/baseline/best.ts --episodes 50 --seed 50000 --out runs/ur5e/cup_plate/bc_eval_baseline.json
+
+python -m physical_ai.evaluate --robot ur5e --task cup_plate --kind bc --checkpoint runs/ur5e/cup_plate/proprio/best.ts --episodes 50 --seed 50000 --out runs/ur5e/cup_plate/bc_eval.json
+
+python -m physical_ai.evaluate --robot ur5e --task cup_plate --kind bc --checkpoint runs/ur5e/cup_plate/proprio_aug/best.ts --episodes 50 --seed 50000 --out runs/ur5e/cup_plate/bc_eval_proprio_aug.json

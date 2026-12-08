@@ -1,0 +1,17 @@
+[
+  {
+    "geom": {
+      "table_top": {"rgba": [0.45, 0.48, 0.42, 1.0]}
+    }
+  },
+  {
+    "geom": {
+      "table_top": {"friction": [0.6, 0.01, 0.001]}
+    }
+  },
+  {
+    "camera": {
+      "overview": {"fovy": [56]}
+    }
+  }
+]

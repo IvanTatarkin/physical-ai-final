@@ -1,0 +1,15 @@
+{
+  "train": [
+    "configs/robustness_train_table_color.json",
+    "configs/robustness_train_table_friction.json",
+    "configs/robustness_train_camera_fovy.json"
+  ],
+  "select": [
+    "configs/robustness_select_table_color.json",
+    "configs/robustness_select_table_friction.json",
+    "configs/robustness_select_camera_fovy.json"
+  ],
+  "holdout": [
+    "configs/robustness_holdout_light.json"
+  ]
+}
